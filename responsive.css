@@ -1,0 +1,74 @@
+@media screen and (max-width:599px) {
+    .search-bar{
+        display: none;
+    }
+    .larger-text-size{
+        font-size: 5vh;
+    }
+    .large-text-size{
+        font-size: 3.5vh;
+    }
+    .small-text-size{
+        font-size: 13px;
+    }
+    .smaller-text-size{
+        font-size: 10px;
+    }
+    .banner{
+        margin: 0 5vh;
+    }
+    .medium-text-size{
+        font-size: 2vh;
+    }
+    .header3{
+        display: none;
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .promo{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .flash-sales-grid{
+        padding: 0;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .button{
+        padding: 0.9vh 3.1vh;
+    }
+    .slider{
+        height: 50vh;
+    }
+    .default-padding{
+        padding: 10px;
+    }
+    .large-padding{
+        padding: 15px;
+    }
+    .larger-padding{
+        padding: 5vh;
+    }
+    .x-larger-padding{
+        padding: 10vh;
+    }
+    .shop-now-grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+@media screen and (max-width:380px){
+    .latest-news-grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .flash-sales-grid{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .customers-favorites-grid{
+        grid-template-columns: repeat(1,1fr);
+
+    }
+}
+@media screen and (max-width:1024px){
+    
+}

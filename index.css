@@ -1,0 +1,338 @@
+:root{
+    --black-color:#182D3F;
+    --badge-color:#167BD3;
+    --shadow-color:#EEEEEE;
+    --text-grey-color:#B3B3B3;
+    --text-dark-grey-color:#97989C;
+    --footer-color:#0D2235;
+    --green-color:#BBFFBB;
+    --light-blue-color:#F0F8FC;
+    --light-orange:#FBB353;
+    --dark-orange:#FF8948;
+
+}
+
+@font-face {
+    font-family: poppins;
+    src: url(./fonts/poppins.woff2);
+}
+@font-face {
+    font-family: poppins-bold;
+    src: url(./fonts/poppins-bold.ttf);
+}
+@font-face {
+    font-family: poppins-extra-bold;
+    src: url(./fonts/poppins-extra-bold.ttf);
+}
+/* colors : */
+.light-blue{
+    background: var(--light-blue-color);
+}
+.green-background{
+    background-color: var(--green-color);
+}
+.light-grey-background{
+    background-color: var(--text-grey-color);
+}
+.light-grey{
+    color: var(--text-grey-color);
+}
+.dark-grey{
+    color: var(--text-dark-grey-color);
+}
+.blue{
+    color: var(--badge-color);
+}
+.black{
+    color: var(--black-color);
+}
+.blacker{
+    color: black;
+}
+.white{
+    color: white;
+}
+/* weights */
+.bold-font{
+    font-family: poppins-bold;
+    font-weight: 900;
+}
+.bolder-font{
+    font-family: poppins-extra-bold;
+    font-weight: 900;
+}
+.medium-font{
+    font-weight: 500;
+}
+/* axis: */
+.row{
+    display: flex;
+    flex-direction: row;
+}
+.center-row{
+    justify-content: center;
+}
+.left-row{
+    justify-content: flex-start;
+}
+.right-row{
+    justify-content: flex-end;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+}
+.center-column{
+    align-items: center;
+}
+.left-column{
+    align-items: flex-start;
+}
+
+
+/* sizes: */
+.tiny-icon{
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+}
+.small-icon{
+    width: 32px;
+    height: 32px;
+}
+.medium-icon{
+    width: 85px;
+    height: 85px;
+}
+.smaller-text-size{
+    font-size: 13px;
+}
+.small-text-size{
+    font-size: 16px;
+}
+.medium-text-size{
+    font-size: 3.5vh;
+}
+.large-text-size{
+    font-size: 5vh;
+}
+.larger-text-size{
+    font-size: 9vh;
+}
+
+/* padding */
+.default-padding{
+    padding: 15px;
+}
+.large-padding{
+    padding: 22px;
+}
+.larger-padding{
+    padding: 10vh;
+}
+.x-larger-padding{
+    padding: 20vh;
+}
+.small-spacer{
+    margin-bottom: 5px;
+}
+.medium-spacer{
+    margin-bottom: 10px;
+}
+.large-spacer{
+    margin-bottom: 4vh;
+}
+/* shapes */
+.rounded-corner{
+    border-radius: 30px;
+}
+.small-rounded-corner{
+    border-radius: 7px;
+}
+.medium-rounded-corner{
+    border-radius: 15px;
+}
+/* shadows */
+.wide-shadow{
+    box-shadow: 2px 3px 10px 2px var(--shadow-color);
+}
+/* borders */
+.border-small{
+    border: 1.2px solid var(--shadow-color);
+}
+/* positions */
+.sticky{
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+}
+/* grid columns */
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins';
+}
+
+header{
+    font-family: poppins;
+}
+header div{
+    font-weight: 700;
+    
+}
+/* elements */
+.header2{
+    padding-top: 4vh;
+}
+.header3 p{
+    margin: 0 15px;   
+}
+.header3 p:hover{
+    color: var(--badge-color);
+}
+.search-bar{
+    width: 52%;
+    padding: 15px 20px;
+    margin: 0 3%;
+}
+.menu-icon{
+    margin: 0px 15px;
+}
+.slider{
+    padding-left: 10vh;
+    background: url('./images/slider/1.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 78vh;
+    text-align: start
+}
+.small-button{
+    width: fit-content;
+    padding: 1.4vh 3vh;
+    color: var(--black-color);
+    font-weight: 3vh;
+    background-color: white;
+    border-radius: 7px;
+    font-weight: bolder;
+}
+.button{
+    width: fit-content;
+    padding: 1.4vh 6.1vh;
+    color: var(--black-color);
+    font-weight: 3vh;
+    background-color: white;
+    border-radius: 7px;
+    font-weight: bolder;
+}
+.category{
+    padding: 6vh 15vh;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    height: fit-content;
+    gap: 20px;
+}
+.grid-item{
+    width: 100%;
+    height: 100%;
+    min-height: 15vh;
+}
+.promo{
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-right: 20vh;
+    padding-left: 20vh;
+}
+.banner{
+    background: url(./images/banner.webp);
+    min-height: 50vh;
+    border-radius: 20px;
+    margin: 0 20vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.flash-sales-grid{
+    height: max-content;
+}
+.flash-sales-grid .grid-item{
+    min-height: 70vh;
+}
+.progress-bar{
+    height: 10px;
+}
+.progress-value{
+    border-radius: 20px;
+    background: linear-gradient(to right, var(--light-orange), var(--dark-orange));
+    transition: all 2s ease-in-out;
+    
+}
+.flash-sales-grid-image{
+    height: 100%;
+    padding-top: 2vh;
+    padding-left: 2vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.shop-now-grid{
+    grid-template-columns: repeat(2, 1fr);
+    height: fit-content;
+    gap: 0;
+}
+.shop-now-grid-item{
+    min-height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 4vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.customers-favorites-grid{
+    height: max-content;
+}
+.customers-favorites-grid .grid-item{
+    min-height: 65vh;
+}
+.brands-grid{
+    grid-template-columns: repeat(6,1fr);
+}
+.brands{
+    border-bottom: solid var(--shadow-color) 1px;
+}
+.shop-looks-grid{
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+.shop-looks-grid .grid-item{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 50vh;
+}
+.shop-looks{
+    border-bottom: solid var(--shadow-color) 1px;
+}
+.latest-news-grid{
+    grid-template-columns: repeat(3, 1fr);
+}
+.latest-news-grid .grid-item{
+    min-height: 45vh;
+    border: solid 1px var(--shadow-color);
+}
+footer{
+    background-color: var(--footer-color);
+}
+.footer-grid{
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    height: fit-content;
+}
+.footer-grid .grid-item{
+    min-height: 10vh;
+}
